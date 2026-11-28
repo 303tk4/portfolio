@@ -67,29 +67,29 @@
         }
       },
       {
-        "src": "/images/kimagure-player-podcast.jpg",
+        "src": "/images/kimagure-player-audiobook.jpg",
         "label": {
-          "ja": "全画面プレイヤー（ポッドキャスト）",
-          "en": "Full-Screen Player (Podcasts)",
-          "zh-TW": "全螢幕播放器（Podcast 模式）"
+          "ja": "全画面プレイヤー",
+          "en": "Full-Screen Player",
+          "zh-TW": "全螢幕播放器"
         },
         "caption": {
-          "ja": "プレイリスト管理、エピソード詳細、速度・音量設定、スキップボタンを押しやすく配置。",
-          "en": "Quick-access controls for playlist episodes, speed, volume boost, sleep timer, and custom skips.",
-          "zh-TW": "直覺配置單集清單、倍速調整、音量增強、睡眠定時與快轉／倒轉按鍵。"
+          "ja": "作品カラーに合わせたダイナミックな配色。速度変更、音量ブースト、スリープタイマー、スキップボタンを押しやすく配置。",
+          "en": "Dynamic artwork-tinted theme with easy-to-tap controls for playback speed, volume boost, sleep timer, and skip buttons.",
+          "zh-TW": "依作品封面主色動態呈現介面配色，並直覺配置倍速調整、音量增強、睡眠定時與快轉／倒轉按鍵。"
         }
       },
       {
-        "src": "/images/kimagure-player-audiobook.jpg",
+        "src": "/images/kimagure-radio.jpg",
         "label": {
-          "ja": "全画面プレイヤー（オーディオブック）",
-          "en": "Full-Screen Player (Audiobooks)",
-          "zh-TW": "全螢幕播放器（有聲書模式）"
+          "ja": "インターネットラジオ機能",
+          "en": "Internet Radio",
+          "zh-TW": "網路廣播功能"
         },
         "caption": {
-          "ja": "チャプター切り替えやタイムスタンプ付きメモ（+ Note）機能を備え、作品カラーに合わせた配色で表示。",
-          "en": "Includes chapter navigation and timestamped notes (+ Note), styled with an artwork-tinted theme.",
-          "zh-TW": "具備章節切換與時間戳記筆記（+ Note）功能，並依封面主色呈現專屬介面配色。"
+          "ja": "地域やジャンル別で、人気ラジオ局が選べます。目覚ましタイマー再生機能あり。",
+          "en": "Browse popular radio stations by region or genre, with a built-in alarm timer for scheduled wake-up playback.",
+          "zh-TW": "可依地區或類型選擇熱門廣播電台，並支援鬧鐘定時播放功能。"
         }
       },
       {
