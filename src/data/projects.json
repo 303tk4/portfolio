@@ -1,10 +1,10 @@
 [
   {
     "id": "Kimagure-AudiobookPlayer",
-    "title": "Kimagure Book & Podcast Player",
+    "title": "Kimagure Book, Podcast & Radio Player",
     "subtitleNames": [
-      "きまぐれオーディオブック＆ポッドキャストプレイヤー",
-      "Kimagure 有聲書與 Podcast 播放器"
+      "きまぐれプレイヤー：オーディオブック・ポッドキャスト・ラジオ",
+      "Kimagure 播放器：有聲書、Podcast 與電台"
     ],
     "tagline": {
       "ja": "まるで6個のプレイヤーがひとつの画面に。聴き途中のオーディオブックやポッドキャストを、いつでも1タップで即再生。",
@@ -12,9 +12,9 @@
       "zh-TW": "彷彿將六台播放器集中在同一畫面。聆聽中的有聲書與 Podcast，隨時單鍵即時續播。"
     },
     "description": {
-      "ja": "通勤中、散歩中、家事の途中。オーディオブックやポッドキャストは、たいてい最後まで聴く前に中断していませんか。\n気まぐれプレイヤーなら、最大６つデッキで別々の本やポッドキャストを再生します。小説、ニュース、ビジネスなど、気分次第で聴きたいものが変わっても、いつでもワンタップで以前聴いたところから再開できます。自分の録音データなどの音源や、インターネットラジオ（開発中）にも対応。\n（Google Play Store近日公開予定）",
-      "en": "On your commute, out for a walk, or doing chores around the house—most audiobooks and podcasts get paused long before they finish.\nWith Kimagure Book & Podcast Player, up to six decks keep separate books and podcasts ready at once. Whether you feel like fiction, news, or business, you can resume right where you left off with a single tap. Also supports your own audio recordings and internet radio (in development).\n(Coming soon to Google Play Store)",
-      "zh-TW": "通勤時、散步時、做家事的空檔。有聲書與 Podcast 往往還沒聽完就得先暫停。\n隨興播放器讓您透過最多 6 個播放面板同時切換不同的書籍與 Podcast。無論想聽小說、新聞還是商業書籍，都能依心情隨時單鍵從上次中斷處接續播放。亦支援個人錄音等音訊檔，並計畫支援網路廣播（開發中）。\n（預定近期上架 Google Play Store）"
+      "ja": "通勤中、散歩中、家事の途中。オーディオブックやポッドキャストは、たいてい最後まで聴く前に中断していませんか。\n気まぐれプレイヤーなら、最大６つデッキで別々の本やポッドキャストを再生します。小説、ニュース、ビジネスなど、気分次第で聴きたいものが変わっても、いつでもワンタップで以前聴いたところから再開できます。自分の録音データなどの音源や、インターネットラジオにも対応。\n（Google Play Store近日公開予定）",
+      "en": "On your commute, out for a walk, or doing chores around the house—most audiobooks and podcasts get paused long before they finish.\nWith Kimagure Book, Podcast & Radio Player, up to six decks keep separate books and podcasts ready at once. Whether you feel like fiction, news, or business, you can resume right where you left off with a single tap. Also supports your own audio recordings and internet radio.\n(Coming soon to Google Play Store)",
+      "zh-TW": "通勤時、散步時、做家事的空檔。有聲書與 Podcast 往往還沒聽完就得先暫停。\n隨興播放器讓您透過最多 6 個播放面板同時切換不同的書籍與 Podcast。無論想聽小說、新聞還是商業書籍，都能依心情隨時單鍵從上次中斷處接續播放。亦支援個人錄音等音訊檔及網路廣播。\n（預定近期上架 Google Play Store）"
     },
     "highlights": {
       "ja": [

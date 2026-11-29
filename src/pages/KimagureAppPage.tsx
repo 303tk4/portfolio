@@ -596,10 +596,10 @@ export function KimagureAppPage({
             </h3>
             <p className="text-xs text-slate-600 sm:text-sm">
               {locale === 'en'
-                ? 'Review how Kimagure Book & Podcast Player handles local audio files and Podcast requests.'
+                ? 'Review how Kimagure Book, Podcast & Radio Player handles local audio files and Podcast requests.'
                 : locale === 'zh-TW'
-                  ? '查看 Kimagure Book & Podcast Player 的本機音訊與 Podcast 隱私權政策說明。'
-                  : 'Kimagure Book & Podcast Player における端末内データおよび Podcast 通信の取り扱いについてご確認いただけます。'}
+                  ? '查看 Kimagure Book, Podcast & Radio Player 的本機音訊與 Podcast 隱私權政策說明。'
+                  : 'Kimagure Book, Podcast & Radio Player における端末内データおよび Podcast 通信の取り扱いについてご確認いただけます。'}
             </p>
           </div>
         </div>
