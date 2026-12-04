@@ -25,17 +25,17 @@
     },
     "highlights": {
       "ja": [
-        "「Now Reading」の6マス画面から聴きたい本・ポッドキャストを1タップで切り替え",
+        "「Now Listening」の4・6マス画面から聴きたい本・ポッドキャストを1タップで切り替え",
         "再生途中でも前回の停止位置・再生速度・音量ブースト設定のまま即再開",
         "全画面プレイヤーと本棚（Bookshelf）をスムーズに行き来できるUI"
       ],
       "en": [
-        "Switch between 6 active audiobooks or podcast playlists from the Now Reading grid in one tap",
+        "Switch between 4 or 6 active audiobooks or podcast playlists from the Now Listening grid in one tap",
         "Resume instantly with per-deck playback position, speed, and volume boost preserved",
         "Smooth navigation between full-screen player controls and the Bookshelf library"
       ],
       "zh-TW": [
-        "從「Now Reading」6 格面板單鍵切換想聽的書籍或 Podcast 播放清單",
+        "從「Now Listening」4 格或 6 格面板單鍵切換想聽的書籍或 Podcast 播放清單",
         "保留各卡座獨立的播放進度、倍速與音量增強設定並立即續播",
         "在全螢幕播放器與書櫃（Bookshelf）之間流暢切換操作"
       ]
@@ -54,16 +54,17 @@
     },
     "items": [
       {
-        "src": "/images/kimagure-tiles.jpg",
+        "src": "/images/kimagure-decks.png",
+        "wide": true,
         "label": {
-          "ja": "6マス再生デッキ（Now Reading）",
-          "en": "6-Deck Home (Now Reading)",
-          "zh-TW": "6 格播放面板（Now Reading）"
+          "ja": "4・6マス再生デッキ（Now Listening）",
+          "en": "4 & 6-Deck Home (Now Listening)",
+          "zh-TW": "4／6 格播放面板（Now Listening）"
         },
         "caption": {
-          "ja": "聴き途中のオーディオブックやポッドキャストを最大6つ並べて、1タップで即再生・切り替え。",
-          "en": "Keep up to 6 in-progress audiobooks and podcasts ready for instant one-tap playback.",
-          "zh-TW": "最多可並列 6 組聆聽中的有聲書與 Podcast，單鍵點擊立即切換續播。"
+          "ja": "聴きかけのオーディオブックやポッドキャストを4つまたは6つ並べて、1タップで即再生・切り替え。",
+          "en": "Keep 4 or 6 in-progress audiobooks and podcasts ready for instant one-tap playback.",
+          "zh-TW": "可並列 4 組或 6 組聆聽中的有聲書與 Podcast，單鍵點擊立即切換續播。"
         }
       },
       {

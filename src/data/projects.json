@@ -7,7 +7,7 @@
       "Kimagure 播放器：有聲書、Podcast 與電台"
     ],
     "tagline": {
-      "ja": "まるで6個のプレイヤーがひとつの画面に。聴き途中のオーディオブックやポッドキャストを、いつでも1タップで即再生。",
+      "ja": "まるで6個のプレイヤーがひとつの画面に。聴きかけのオーディオブックやポッドキャストを、いつでも1タップで即再生。",
       "en": "Like having six players on one screen. Resume any in-progress audiobook or podcast with a single tap.",
       "zh-TW": "彷彿將六台播放器集中在同一畫面。聆聽中的有聲書與 Podcast，隨時單鍵即時續播。"
     },
@@ -18,19 +18,19 @@
     },
     "highlights": {
       "ja": [
-        "最大6個の再生デッキ（Now Reading）から、オーディオブックもポッドキャスト再生リストも1タップで即切り替え・再生",
+        "最大6個の再生デッキ（Now Listening）から、オーディオブックもポッドキャスト再生リストも1タップで即切り替え・再生",
         "デッキごとに再生位置・再生速度・音量ブースト・スリープタイマーを独立して保存し、複数作品の並行視聴に最適化",
         "ソートや絞り込みに対応した本棚（Bookshelf）を備え、多数の手持ちタイトルもスマートに管理可能",
         "技術面：Kotlin による Android ネイティブアプリ。UI フレームワークに Jetpack Compose、ローカル DB に Room SQLite を採用"
       ],
       "en": [
-        "Up to 6 Now Reading playback decks for instant one-tap switching across audiobooks and podcast playlists",
+        "Up to 6 Now Listening playback decks for instant one-tap switching across audiobooks and podcast playlists",
         "Independent per-deck playback position, speed, volume boost, and sleep timer states",
         "Full-featured Bookshelf with sorting, filtering, and progress tracking across large collections",
         "Native Android app built in Kotlin with Jetpack Compose for UI and Room SQLite for local persistence (Google Play release planned)"
       ],
       "zh-TW": [
-        "最多 6 個播放卡座（Now Reading），單鍵點擊即可即時切換並續播有聲書或 Podcast 播放清單",
+        "最多 6 個播放卡座（Now Listening），單鍵點擊即可即時切換並續播有聲書或 Podcast 播放清單",
         "每個卡座皆獨立保存播放進度、倍速、音量增強與睡眠定時設定",
         "內建支援排序、篩選與進度管理的書櫃（Bookshelf），輕鬆整理大量收藏",
         "技術架構：以 Kotlin 開發的 Android 原生應用，採用 Jetpack Compose 介面框架與 Room SQLite 本地資料庫（預定上架 Google Play）"
