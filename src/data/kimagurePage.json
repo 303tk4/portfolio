@@ -54,12 +54,11 @@
     },
     "items": [
       {
-        "src": "/images/kimagure-decks.png",
-        "wide": true,
+        "src": "/images/kimagure-tiles-4.jpg",
         "label": {
-          "ja": "4・6マス再生デッキ（Now Listening）",
-          "en": "4 & 6-Deck Home (Now Listening)",
-          "zh-TW": "4／6 格播放面板（Now Listening）"
+          "ja": "4マス再生デッキ（Now Listening）",
+          "en": "4-Deck Home (Now Listening)",
+          "zh-TW": "4 格播放面板（Now Listening）"
         },
         "caption": {
           "ja": "聴きかけのオーディオブックやポッドキャストを4つまたは6つ並べて、1タップで即再生・切り替え。",

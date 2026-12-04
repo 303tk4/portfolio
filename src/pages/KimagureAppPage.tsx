@@ -23,7 +23,6 @@ import type { Locale, LocalizedString, LocalizedStringArray, Project } from '../
 
 interface GalleryItem {
   src: string;
-  wide?: boolean;
   label: LocalizedString;
   caption: LocalizedString;
 }
@@ -376,30 +375,15 @@ export function KimagureAppPage({
                 key={item.src}
                 className="flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white"
               >
-                <div
-                  className={`flex items-center justify-center border-b border-slate-100 bg-slate-100/80 sm:min-h-[414px] ${
-                    item.wide ? 'p-3' : 'p-5'
-                  }`}
-                >
-                  {item.wide ? (
-                    <div className="w-full max-w-[300px] lg:max-w-none">
-                      <img
-                        src={item.src}
-                        alt={label}
-                        loading="lazy"
-                        className="block h-auto w-full"
-                      />
-                    </div>
-                  ) : (
-                    <div className="w-[168px] overflow-hidden rounded-[20px] bg-slate-950 shadow-lg ring-1 ring-slate-900/20">
-                      <img
-                        src={item.src}
-                        alt={label}
-                        loading="lazy"
-                        className="block h-auto w-full object-cover"
-                      />
-                    </div>
-                  )}
+                <div className="flex items-center justify-center border-b border-slate-100 bg-slate-100/80 p-5">
+                  <div className="w-[168px] overflow-hidden rounded-[20px] bg-slate-950 shadow-lg ring-1 ring-slate-900/20">
+                    <img
+                      src={item.src}
+                      alt={label}
+                      loading="lazy"
+                      className="block h-auto w-full object-cover"
+                    />
+                  </div>
                 </div>
                 <figcaption className="flex-1 space-y-1.5 p-4">
                   <h4 className="text-sm font-semibold text-slate-900">
