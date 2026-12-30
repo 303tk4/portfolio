@@ -1,7 +1,32 @@
 {
   "video": {
-    "url": "https://www.youtube.com/embed/1R7YxqL6OhQ?si=kkUMkqndOqa--_Gk",
-    "aspect": "portrait",
+    "aspect": "landscape",
+    "items": [
+      {
+        "id": "video-1",
+        "aspect": "landscape",
+        "label": {
+          "ja": "動画 1",
+          "en": "Video 1",
+          "zh-TW": "影片 1"
+        },
+        "url": {
+          "ja": "https://www.youtube.com/embed/Pj6-Y_rvygs?si=-w7caj-Dibxi9YKB",
+          "en": "https://www.youtube.com/embed/XtK_TCf4q3k?si=MXs-YieUlimYubet",
+          "zh-TW": "https://www.youtube.com/embed/-4dcoHyqkfE?si=ir6onABHELwPJBQB"
+        }
+      },
+      {
+        "id": "video-2",
+        "aspect": "portrait",
+        "label": {
+          "ja": "動画 2",
+          "en": "Video 2",
+          "zh-TW": "影片 2"
+        },
+        "url": "https://www.youtube.com/embed/1R7YxqL6OhQ?si=kkUMkqndOqa--_Gk"
+      }
+    ],
     "sectionTitle": {
       "ja": "デモ動画（約50秒）",
       "en": "Demo Video (approx. 50 sec)",

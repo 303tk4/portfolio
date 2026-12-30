@@ -27,10 +27,18 @@ interface GalleryItem {
   caption: LocalizedString;
 }
 
+interface VideoItem {
+  id: string;
+  label: LocalizedString;
+  url: LocalizedString;
+  aspect?: string;
+}
+
 interface KimagurePageConfig {
   video: {
-    url: string;
+    url?: LocalizedString;
     aspect: string;
+    items?: VideoItem[];
     sectionTitle: LocalizedString;
     sectionSubtitle: LocalizedString;
     additionalNote?: LocalizedString;
@@ -119,13 +127,22 @@ export function KimagureAppPage({
   const description = resolveText(project.description, locale);
   const highlights = resolveList(project.highlights, locale);
 
-  const videoUrl = pageConfig.video.url.trim();
+  const videoItems = pageConfig.video.items ?? [];
+  const [activeVideoIndex, setActiveVideoIndex] = useState(0);
+  const activeVideoItem = videoItems[activeVideoIndex] ?? videoItems[0];
+  const rawVideoUrl = activeVideoItem
+    ? resolveText(activeVideoItem.url, locale)
+    : pageConfig.video.url
+      ? resolveText(pageConfig.video.url, locale)
+      : '';
+  const videoUrl = rawVideoUrl.trim();
   const embedVideoUrl = videoUrl ? getEmbedUrl(videoUrl) : null;
   const videoSubtitle = resolveText(pageConfig.video.sectionSubtitle, locale).trim();
   const videoAdditionalNote = pageConfig.video.additionalNote
     ? resolveText(pageConfig.video.additionalNote, locale).trim()
     : '';
-  const isPortraitVideo = pageConfig.video.aspect !== 'landscape';
+  const isPortraitVideo =
+    (activeVideoItem?.aspect ?? pageConfig.video.aspect) !== 'landscape';
   const videoHighlights = resolveList(pageConfig.video.highlights, locale);
 
   const apkUrl = pageConfig.apkRelease.downloadUrl.trim();
@@ -261,30 +278,110 @@ export function KimagureAppPage({
       <section
         id="demo-video"
         aria-labelledby="demo-video-heading"
-        className="scroll-mt-8 rounded-2xl border border-slate-200 bg-white p-6 sm:p-8"
+        className="scroll-mt-8 space-y-6 rounded-2xl border border-slate-200 bg-white p-6 sm:p-8"
       >
-        <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
-          <div className="space-y-5 lg:col-span-6">
-            <div className="space-y-1.5">
-              <div className="inline-flex items-center gap-2 text-xs font-semibold tracking-wider text-indigo-600 uppercase">
-                <Film className="h-4 w-4" />
-                <span>App Walkthrough</span>
-              </div>
-              <h3
-                id="demo-video-heading"
-                className="text-xl font-bold tracking-tight text-slate-900 sm:text-2xl"
-              >
-                {resolveText(pageConfig.video.sectionTitle, locale)}
-              </h3>
-              {videoSubtitle && (
-                <p className="text-sm leading-relaxed text-slate-600 sm:text-base">
-                  {videoSubtitle}
-                </p>
-              )}
+        <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div className="space-y-1.5">
+            <div className="inline-flex items-center gap-2 text-xs font-semibold tracking-wider text-indigo-600 uppercase">
+              <Film className="h-4 w-4" />
+              <span>App Walkthrough</span>
             </div>
+            <h3
+              id="demo-video-heading"
+              className="text-xl font-bold tracking-tight text-slate-900 sm:text-2xl"
+            >
+              {resolveText(pageConfig.video.sectionTitle, locale)}
+            </h3>
+            {videoSubtitle && (
+              <p className="text-sm leading-relaxed text-slate-600 sm:text-base">
+                {videoSubtitle}
+              </p>
+            )}
+          </div>
 
+          {videoItems.length > 1 && (
+            <div
+              role="tablist"
+              aria-label={resolveText(pageConfig.video.sectionTitle, locale)}
+              className="inline-flex shrink-0 self-start rounded-xl border border-slate-200 bg-slate-100/80 p-1 sm:self-auto"
+            >
+              {videoItems.map((item, index) => {
+                const isActive = index === activeVideoIndex;
+                return (
+                  <button
+                    key={item.id}
+                    type="button"
+                    role="tab"
+                    aria-selected={isActive}
+                    onClick={() => setActiveVideoIndex(index)}
+                    className={`cursor-pointer rounded-lg px-3.5 py-1.5 text-xs font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 ${
+                      isActive
+                        ? 'bg-white text-slate-900 shadow-xs'
+                        : 'text-slate-600 hover:text-slate-900'
+                    }`}
+                  >
+                    {resolveText(item.label, locale)}
+                  </button>
+                );
+              })}
+            </div>
+          )}
+        </div>
+
+        <div className="flex justify-center">
+          <div
+            className={`w-full overflow-hidden rounded-2xl border border-slate-200 bg-slate-950 shadow-lg ${
+              isPortraitVideo
+                ? 'max-w-[290px] aspect-[9/16]'
+                : 'max-w-4xl aspect-video'
+            }`}
+          >
+            {videoUrl ? (
+              embedVideoUrl ? (
+                <iframe
+                  key={embedVideoUrl}
+                  src={embedVideoUrl}
+                  title={resolveText(pageConfig.video.sectionTitle, locale)}
+                  className="h-full w-full border-0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  allowFullScreen
+                />
+              ) : (
+                <video
+                  key={videoUrl}
+                  src={videoUrl}
+                  controls
+                  playsInline
+                  preload="metadata"
+                  className="h-full w-full object-contain"
+                />
+              )
+            ) : (
+              <div className="flex h-full w-full flex-col items-center justify-center gap-4 bg-gradient-to-b from-slate-900 via-slate-900 to-slate-950 p-6 text-center text-white">
+                <div className="flex h-14 w-14 items-center justify-center rounded-full border border-white/15 bg-white/10 text-white shadow-inner">
+                  <Play className="ml-0.5 h-6 w-6" />
+                </div>
+                <div className="space-y-2">
+                  <p className="text-sm font-semibold tracking-tight text-white">
+                    {resolveText(pageConfig.video.placeholderTitle, locale)}
+                  </p>
+                  <p className="text-xs leading-relaxed text-slate-300">
+                    {resolveText(
+                      pageConfig.video.placeholderDescription,
+                      locale,
+                    )}
+                  </p>
+                </div>
+              </div>
+            )}
+          </div>
+        </div>
+
+        {(videoHighlights.length > 0 || videoAdditionalNote) && (
+          <div className="space-y-4 border-t border-slate-100 pt-5">
             {videoHighlights.length > 0 && (
-              <ul className="space-y-2.5">
+              <ul className="grid grid-cols-1 gap-3 md:grid-cols-3">
                 {videoHighlights.map((item) => (
                   <li
                     key={item}
@@ -303,53 +400,7 @@ export function KimagureAppPage({
               </p>
             )}
           </div>
-
-          <div className="flex justify-center lg:col-span-6">
-            <div
-              className={`w-full overflow-hidden rounded-2xl border border-slate-200 bg-slate-950 shadow-lg ${
-                isPortraitVideo ? 'max-w-[290px] aspect-[9/16]' : 'aspect-video'
-              }`}
-            >
-              {videoUrl ? (
-                embedVideoUrl ? (
-                  <iframe
-                    src={embedVideoUrl}
-                    title={resolveText(pageConfig.video.sectionTitle, locale)}
-                    className="h-full w-full border-0"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerPolicy="strict-origin-when-cross-origin"
-                    allowFullScreen
-                  />
-                ) : (
-                  <video
-                    src={videoUrl}
-                    controls
-                    playsInline
-                    preload="metadata"
-                    className="h-full w-full object-contain"
-                  />
-                )
-              ) : (
-                <div className="flex h-full w-full flex-col items-center justify-center gap-4 bg-gradient-to-b from-slate-900 via-slate-900 to-slate-950 p-6 text-center text-white">
-                  <div className="flex h-14 w-14 items-center justify-center rounded-full border border-white/15 bg-white/10 text-white shadow-inner">
-                    <Play className="ml-0.5 h-6 w-6" />
-                  </div>
-                  <div className="space-y-2">
-                    <p className="text-sm font-semibold tracking-tight text-white">
-                      {resolveText(pageConfig.video.placeholderTitle, locale)}
-                    </p>
-                    <p className="text-xs leading-relaxed text-slate-300">
-                      {resolveText(
-                        pageConfig.video.placeholderDescription,
-                        locale,
-                      )}
-                    </p>
-                  </div>
-                </div>
-              )}
-            </div>
-          </div>
-        </div>
+        )}
       </section>
 
       {/* Individual Screenshots Section */}

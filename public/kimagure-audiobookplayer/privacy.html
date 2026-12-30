@@ -448,6 +448,7 @@
             <p><strong>アプリ名 / App Name:</strong> Kimagure Book &amp; Podcast Player</p>
             <p><strong>開発者 / Developer:</strong> Studio 303</p>
             <p><strong>制定日 / Effective Date:</strong> 2026年11月25日（November 25, 2026）</p>
+            <p><strong>改定日 / Last Updated:</strong> 2026年12月31日（December 31, 2026）</p>
           </div>
 
           <nav class="lang-jump" aria-label="言語セクションへの移動 / Jump to language">
@@ -478,10 +479,13 @@
               <li>再生位置（進捗）、再生速度・音量設定、評価（★）、タグ、タイムスタンプ付きメモ、再生リスト</li>
               <li>バックアップ機能（JSONファイル）により利用者が任意の場所へ書き出したバックアップデータ</li>
             </ul>
+            <p>
+              バックアップファイルは、利用者が共有などの操作をしたときに限り、利用者が選んだ保存先やアプリへ渡されます。
+            </p>
 
             <h3>3. インターネット通信および外部サービスとの連携について</h3>
             <p>
-              本アプリは、Podcast（ポッドキャスト）機能の提供に必要な範囲でのみインターネット通信を行います。ローカルのオーディオブックおよびその他の音源ファイルの走査・再生時に外部通信を行うことはありません。
+              本アプリは、主にPodcastとラジオの機能のためにインターネット通信を行います。このほか、アプリの更新確認や表示用フォントの取得に、Google Playの機能を使うことがあります。
             </p>
             <ul>
               <li>
@@ -493,6 +497,9 @@
                   <li>
                     <strong>番組情報の取得・音声のストリーミング再生およびダウンロード</strong>：利用者が選択・購読したPodcastのRSSフィードURL、画像URL、音声ファイルURLへ直接アクセスします。
                   </li>
+                  <li>
+                    <strong>ラジオ</strong>：検索語、国・言語などの絞り込み条件、選んだ放送局のIDを Radio Browser へ送信し、再生時は放送局の配信URLへ直接アクセスします。
+                  </li>
                 </ol>
               </li>
               <li>
@@ -500,22 +507,27 @@
               </li>
             </ul>
 
-            <h3>4. 第三者提供・広告・アクセス解析ツールについて</h3>
+            <h3>4. カメラと、端末間の送受信</h3>
+            <p>
+              カメラは、「Wi‑Fiで送受信」でQRコードを読み取るときだけ使用します。画像は保存も送信もしません。この機能では、利用者の操作により、バックアップと同じ内容（進捗、メモ、再生リスト、設定など）を、同じWi‑Fi上の2台の端末間で暗号化して直接送受信します。開発者のサーバーは経由しません。
+            </p>
+
+            <h3>5. 第三者提供・広告・アクセス解析ツールについて</h3>
             <p>
               本アプリには、第三者による広告配信SDKやアクセス解析ツール（Firebase Analytics 等）は一切組み込まれていません。利用者のデータを第三者へ提供・共有することはありません。
             </p>
 
-            <h3>5. データの保持期間と削除方法</h3>
+            <h3>6. データの保持期間と削除方法</h3>
             <p>
               端末内に保存された再生履歴、メモ、Podcastの購読情報およびダウンロード済み音声ファイルは、利用者が本アプリ内で削除操作を行うか、端末から本アプリをアンインストールすることで完全に削除されます。
             </p>
 
-            <h3>6. プライバシーポリシーの変更</h3>
+            <h3>7. プライバシーポリシーの変更</h3>
             <p>
               本アプリの機能追加や法令・プラットフォーム規約の変更に伴い、本ポリシーの内容を改定することがあります。重要な変更がある場合は、本ページにて告知します。
             </p>
 
-            <h3>7. お問い合わせ</h3>
+            <h3>8. お問い合わせ</h3>
             <p>
               本アプリのプライバシーポリシーに関するお問い合わせは、以下の連絡先までご連絡ください。
             </p>
@@ -551,10 +563,13 @@
               <li>Playback progress, speed and volume settings, ratings, tags, timestamped notes, and playlists</li>
               <li>Backup files (JSON) exported manually by the user</li>
             </ul>
+            <p>
+              Backup files are passed to a location or app of your choice only when you save or share them.
+            </p>
 
             <h3>3. Internet Access and External Connections</h3>
             <p>
-              The App uses internet access solely to provide Podcast features. No external network communication occurs when scanning or playing local audiobooks or other local audio folders.
+              The App uses the internet mainly for its Podcast and Radio features. It may also use Google Play features to check for app updates and to obtain display fonts.
             </p>
             <ul>
               <li>
@@ -566,6 +581,9 @@
                   <li>
                     <strong>Feed Retrieval, Streaming, and Episode Downloads:</strong> The App connects directly to the RSS feed URLs, artwork URLs, and audio file URLs of the podcasts you view, subscribe to, or download.
                   </li>
+                  <li>
+                    <strong>Radio:</strong> Search terms, filters such as country and language, and the ID of the station you choose are sent to Radio Browser. Playback connects directly to the station's stream URL.
+                  </li>
                 </ol>
               </li>
               <li>
@@ -573,22 +591,27 @@
               </li>
             </ul>
 
-            <h3>4. Third-Party Sharing, Ads, and Analytics</h3>
+            <h3>4. Camera and device-to-device transfer</h3>
+            <p>
+              The camera is used only to read the QR code for "Send / receive over Wi‑Fi". No images are saved or sent. When you use this feature, the same data as in a backup (such as progress, notes, playlists and settings) is encrypted and sent directly between two devices on the same Wi‑Fi. It does not pass through our servers.
+            </p>
+
+            <h3>5. Third-Party Sharing, Ads, and Analytics</h3>
             <p>
               The App does not integrate any third-party advertising SDKs or analytics tools (such as Firebase Analytics). We do not sell, share, or disclose user data to any third parties.
             </p>
 
-            <h3>5. Data Retention and Deletion</h3>
+            <h3>6. Data Retention and Deletion</h3>
             <p>
               All playback history, notes, podcast subscriptions, and downloaded episodes stored on your device remain until you delete them within the App or uninstall the App from your device.
             </p>
 
-            <h3>6. Changes to This Privacy Policy</h3>
+            <h3>7. Changes to This Privacy Policy</h3>
             <p>
               We may update this Privacy Policy from time to time to reflect app updates or changes in legal or platform requirements. Any updates will be posted on this page.
             </p>
 
-            <h3>7. Contact Us</h3>
+            <h3>8. Contact Us</h3>
             <p>
               If you have any questions regarding this Privacy Policy, please contact us at:
             </p>
